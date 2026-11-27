@@ -1,0 +1,12 @@
+requirement,test,evidence,closure_scope
+PWR-01,SP-01,evidence/metrics.json,model only
+PWR-02,SP-01,evidence/metrics.json,model only
+PWR-03,SP-02,evidence/spice/nominal/ripple-window.csv,model only
+PWR-04,AN-01,evidence/analytical.json,analytical only
+SNS-01,AN-02,evidence/analytical.json,analytical only
+SNS-02,AN-04,evidence/analytical.json,failed at 100 mA
+SNS-03,AN-03,evidence/analytical.json,analytical only
+DIA-01,FW-01,evidence/replays.json,host timing only
+DIA-02,FW-01,evidence/replays.json,host fixtures
+DIA-03,FW-01,evidence/replays.json,host fixture and SPICE proxy
+DIA-04,LAB-01,../docs/laboratory-guide.md,physical verification open

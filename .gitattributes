@@ -1,0 +1,15 @@
+* text=auto eol=lf
+*.pdf binary
+*.png binary
+*.pptx binary
+*.log -whitespace
+*.gtl -whitespace
+*.gbl -whitespace
+*.gts -whitespace
+*.gbs -whitespace
+*.gtp -whitespace
+*.gto -whitespace
+*.gbo -whitespace
+*.gm1 -whitespace
+*.drl -whitespace
+hardware/kicad/layout.svg -whitespace

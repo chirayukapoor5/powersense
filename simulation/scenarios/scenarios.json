@@ -1,0 +1,70 @@
+{
+  "nominal": {},
+  "line-low": {
+    "VIN": "9"
+  },
+  "line-high": {
+    "VIN": "16"
+  },
+  "load-quarter": {
+    "LOAD": "0.25"
+  },
+  "load-one": {
+    "LOAD": "1"
+  },
+  "no-load": {
+    "LOAD": "0"
+  },
+  "corner-9v-0a": {
+    "VIN": "9",
+    "LOAD": "0"
+  },
+  "corner-9v-0.25a": {
+    "VIN": "9",
+    "LOAD": "0.25"
+  },
+  "corner-9v-1a": {
+    "VIN": "9",
+    "LOAD": "1"
+  },
+  "corner-16v-0a": {
+    "VIN": "16",
+    "LOAD": "0"
+  },
+  "corner-16v-0.25a": {
+    "VIN": "16",
+    "LOAD": "0.25"
+  },
+  "corner-16v-1a": {
+    "VIN": "16",
+    "LOAD": "1"
+  },
+  "load-step": {
+    "LOAD": "(time<7m ? .25 : 2)"
+  },
+  "line-step": {
+    "VIN": "PWL(0 12 7m 12 7.02m 9)"
+  },
+  "inductor-low": {
+    "L": "6.56u"
+  },
+  "cap-low": {
+    "C": "40u"
+  },
+  "esr-high": {
+    "ESR": "0.025"
+  },
+  "feedback-high": {
+    "RTOP": "100.1k"
+  },
+  "sense-offset": {
+    "OFFSET": "0.0016",
+    "GAINERR": "0.003"
+  },
+  "adc-clip": {
+    "LOAD": "4"
+  },
+  "shutdown": {
+    "EN": "PWL(0 1 7m 1 7.001m 0)"
+  }
+}

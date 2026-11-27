@@ -1,0 +1,1570 @@
+[
+  {
+    "ref": "J1",
+    "val": "Input terminal",
+    "foot": "term",
+    "x": 12,
+    "y": 14.2,
+    "pins": [
+      [
+        "1",
+        "1",
+        "VIN_JACK",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "GND",
+        "passive"
+      ]
+    ],
+    "group": 0,
+    "notes": ""
+  },
+  {
+    "ref": "F1",
+    "val": "2.5 A fuse",
+    "foot": "2410",
+    "x": 19,
+    "y": 13,
+    "pins": [
+      [
+        "1",
+        "1",
+        "VIN_JACK",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "FUSED",
+        "passive"
+      ]
+    ],
+    "group": 0,
+    "notes": "Select interrupt rating and fuse curve for source"
+  },
+  {
+    "ref": "D1",
+    "val": "SS54 Schottky",
+    "foot": "smb",
+    "x": 28,
+    "y": 13,
+    "pins": [
+      [
+        "1",
+        "1",
+        "VIN_PROTECTED",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "FUSED",
+        "passive"
+      ]
+    ],
+    "group": 0,
+    "notes": "Cathode pin 1; 40 V 5 A candidate"
+  },
+  {
+    "ref": "R2",
+    "val": "20 mΩ shunt",
+    "foot": "2512",
+    "x": 36,
+    "y": 13,
+    "pins": [
+      [
+        "1",
+        "1",
+        "VIN_PROTECTED",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "VIN_BUCK",
+        "passive"
+      ]
+    ],
+    "group": 0,
+    "notes": "0.1% 50 ppm/C procurement target"
+  },
+  {
+    "ref": "U1",
+    "val": "LMR33630ADDA",
+    "foot": "dda",
+    "x": 45,
+    "y": 19,
+    "pins": [
+      [
+        "1",
+        "PGND",
+        "GND",
+        "power_in"
+      ],
+      [
+        "2",
+        "VIN",
+        "VIN_BUCK",
+        "power_in"
+      ],
+      [
+        "3",
+        "EN",
+        "BUCK_EN",
+        "input"
+      ],
+      [
+        "4",
+        "PG",
+        null,
+        "open_collector"
+      ],
+      [
+        "5",
+        "FB",
+        "FB",
+        "input"
+      ],
+      [
+        "6",
+        "VCC",
+        "VCC",
+        "power_out"
+      ],
+      [
+        "7",
+        "BOOT",
+        "BOOT",
+        "passive"
+      ],
+      [
+        "8",
+        "SW",
+        "SW",
+        "output"
+      ],
+      [
+        "9",
+        "EP",
+        "GND",
+        "power_in"
+      ]
+    ],
+    "group": 0,
+    "notes": ""
+  },
+  {
+    "ref": "L1",
+    "val": "8.2 µH",
+    "foot": "ind8",
+    "x": 55.5,
+    "y": 13,
+    "pins": [
+      [
+        "1",
+        "1",
+        "SW",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "REG_5V",
+        "passive"
+      ]
+    ],
+    "group": 0,
+    "notes": "Isat >= 4 A and nominal DCR <= 35 mΩ"
+  },
+  {
+    "ref": "R1",
+    "val": "20 mΩ shunt",
+    "foot": "2512",
+    "x": 71,
+    "y": 13,
+    "pins": [
+      [
+        "1",
+        "1",
+        "REG_5V",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "OUT_5V",
+        "passive"
+      ]
+    ],
+    "group": 0,
+    "notes": "0.1% 50 ppm/C procurement target"
+  },
+  {
+    "ref": "J2",
+    "val": "Load terminal",
+    "foot": "term",
+    "x": 80,
+    "y": 13,
+    "pins": [
+      [
+        "1",
+        "1",
+        "OUT_5V",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "GND",
+        "passive"
+      ]
+    ],
+    "group": 0,
+    "notes": ""
+  },
+  {
+    "ref": "C1",
+    "val": "10 µF 50 V X7R",
+    "foot": "1206",
+    "x": 38,
+    "y": 16,
+    "pins": [
+      [
+        "1",
+        "1",
+        "VIN_BUCK",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "GND",
+        "passive"
+      ]
+    ],
+    "group": 1,
+    "notes": ""
+  },
+  {
+    "ref": "C2",
+    "val": "220 nF 50 V",
+    "foot": "0603",
+    "x": 39.6,
+    "y": 18.3,
+    "pins": [
+      [
+        "1",
+        "1",
+        "VIN_BUCK",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "GND",
+        "passive"
+      ]
+    ],
+    "group": 1,
+    "notes": ""
+  },
+  {
+    "ref": "C3",
+    "val": "100 nF bootstrap",
+    "foot": "0603",
+    "x": 48.4,
+    "y": 14.6,
+    "pins": [
+      [
+        "1",
+        "1",
+        "SW",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "BOOT",
+        "passive"
+      ]
+    ],
+    "group": 1,
+    "notes": ""
+  },
+  {
+    "ref": "C4",
+    "val": "1 µF VCC",
+    "foot": "0603",
+    "x": 52,
+    "y": 23,
+    "pins": [
+      [
+        "1",
+        "1",
+        "VCC",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "GND",
+        "passive"
+      ]
+    ],
+    "group": 1,
+    "notes": ""
+  },
+  {
+    "ref": "C5",
+    "val": "22 µF 16 V X7R",
+    "foot": "1210",
+    "x": 56,
+    "y": 20,
+    "pins": [
+      [
+        "1",
+        "1",
+        "REG_5V",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "GND",
+        "passive"
+      ]
+    ],
+    "group": 1,
+    "notes": "Verify effective 66 µF bank and TI stability guidance"
+  },
+  {
+    "ref": "C6",
+    "val": "22 µF 16 V X7R",
+    "foot": "1210",
+    "x": 61,
+    "y": 20,
+    "pins": [
+      [
+        "1",
+        "1",
+        "REG_5V",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "GND",
+        "passive"
+      ]
+    ],
+    "group": 1,
+    "notes": "Verify effective 66 µF bank and TI stability guidance"
+  },
+  {
+    "ref": "C7",
+    "val": "22 µF 16 V X7R",
+    "foot": "1210",
+    "x": 66,
+    "y": 20,
+    "pins": [
+      [
+        "1",
+        "1",
+        "REG_5V",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "GND",
+        "passive"
+      ]
+    ],
+    "group": 1,
+    "notes": "Verify effective 66 µF bank and TI stability guidance"
+  },
+  {
+    "ref": "C8",
+    "val": "22 µF 16 V X7R",
+    "foot": "1210",
+    "x": 71,
+    "y": 20,
+    "pins": [
+      [
+        "1",
+        "1",
+        "REG_5V",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "GND",
+        "passive"
+      ]
+    ],
+    "group": 1,
+    "notes": "Verify effective 66 µF bank and TI stability guidance"
+  },
+  {
+    "ref": "R3",
+    "val": "100 kΩ 0.1%",
+    "foot": "0603",
+    "x": 48,
+    "y": 25,
+    "pins": [
+      [
+        "1",
+        "1",
+        "REG_5V",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "FB",
+        "passive"
+      ]
+    ],
+    "group": 1,
+    "notes": ""
+  },
+  {
+    "ref": "R4",
+    "val": "24.9 kΩ 0.1%",
+    "foot": "0603",
+    "x": 44,
+    "y": 25,
+    "pins": [
+      [
+        "1",
+        "1",
+        "FB",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "GND",
+        "passive"
+      ]
+    ],
+    "group": 1,
+    "notes": ""
+  },
+  {
+    "ref": "R5",
+    "val": "100 kΩ EN pull-down",
+    "foot": "0603",
+    "x": 41,
+    "y": 23,
+    "pins": [
+      [
+        "1",
+        "1",
+        "BUCK_EN",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "GND",
+        "passive"
+      ]
+    ],
+    "group": 1,
+    "notes": ""
+  },
+  {
+    "ref": "JP1",
+    "val": "Manual enable jumper",
+    "foot": "header2",
+    "x": 35,
+    "y": 23,
+    "pins": [
+      [
+        "1",
+        "1",
+        "VIN_BUCK",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "BUCK_EN",
+        "passive"
+      ]
+    ],
+    "group": 1,
+    "notes": ""
+  },
+  {
+    "ref": "U2",
+    "val": "TPS7A1601DGNR",
+    "foot": "dgn",
+    "x": 20,
+    "y": 35,
+    "pins": [
+      [
+        "1",
+        "OUT",
+        "V3V3",
+        "power_out"
+      ],
+      [
+        "2",
+        "FB",
+        "LDO_FB",
+        "input"
+      ],
+      [
+        "3",
+        "PG",
+        null,
+        "open_collector"
+      ],
+      [
+        "4",
+        "GND",
+        "GND",
+        "power_in"
+      ],
+      [
+        "5",
+        "EN",
+        "VIN_PROTECTED",
+        "input"
+      ],
+      [
+        "6",
+        "NC",
+        null,
+        "no_connect"
+      ],
+      [
+        "7",
+        "DELAY",
+        null,
+        "passive"
+      ],
+      [
+        "8",
+        "IN",
+        "VIN_PROTECTED",
+        "power_in"
+      ],
+      [
+        "9",
+        "EP",
+        "GND",
+        "power_in"
+      ]
+    ],
+    "group": 2,
+    "notes": ""
+  },
+  {
+    "ref": "R6",
+    "val": "178 kΩ",
+    "foot": "0603",
+    "x": 16,
+    "y": 40,
+    "pins": [
+      [
+        "1",
+        "1",
+        "V3V3",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "LDO_FB",
+        "passive"
+      ]
+    ],
+    "group": 2,
+    "notes": ""
+  },
+  {
+    "ref": "R7",
+    "val": "100 kΩ",
+    "foot": "0603",
+    "x": 22,
+    "y": 40,
+    "pins": [
+      [
+        "1",
+        "1",
+        "LDO_FB",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "GND",
+        "passive"
+      ]
+    ],
+    "group": 2,
+    "notes": ""
+  },
+  {
+    "ref": "C9",
+    "val": "10 µF 50 V X7R",
+    "foot": "1206",
+    "x": 27,
+    "y": 34,
+    "pins": [
+      [
+        "1",
+        "1",
+        "VIN_PROTECTED",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "GND",
+        "passive"
+      ]
+    ],
+    "group": 2,
+    "notes": ""
+  },
+  {
+    "ref": "C10",
+    "val": "10 µF 10 V X7R",
+    "foot": "1206",
+    "x": 13.5,
+    "y": 33,
+    "pins": [
+      [
+        "1",
+        "1",
+        "V3V3",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "GND",
+        "passive"
+      ]
+    ],
+    "group": 2,
+    "notes": ""
+  },
+  {
+    "ref": "U3",
+    "val": "INA190A2DCKR",
+    "foot": "sc70",
+    "x": 73,
+    "y": 27,
+    "pins": [
+      [
+        "1",
+        "REF",
+        "GND",
+        "input"
+      ],
+      [
+        "2",
+        "GND",
+        "GND",
+        "power_in"
+      ],
+      [
+        "3",
+        "VS",
+        "V3V3",
+        "power_in"
+      ],
+      [
+        "4",
+        "IN+",
+        "REG_5V",
+        "input"
+      ],
+      [
+        "5",
+        "IN-",
+        "OUT_5V",
+        "input"
+      ],
+      [
+        "6",
+        "OUT",
+        "ILOAD_RAW",
+        "output"
+      ]
+    ],
+    "group": 3,
+    "notes": ""
+  },
+  {
+    "ref": "U8",
+    "val": "INA190A2DCKR",
+    "foot": "sc70",
+    "x": 32,
+    "y": 30,
+    "pins": [
+      [
+        "1",
+        "REF",
+        "GND",
+        "input"
+      ],
+      [
+        "2",
+        "GND",
+        "GND",
+        "power_in"
+      ],
+      [
+        "3",
+        "VS",
+        "V3V3",
+        "power_in"
+      ],
+      [
+        "4",
+        "IN+",
+        "VIN_PROTECTED",
+        "input"
+      ],
+      [
+        "5",
+        "IN-",
+        "VIN_BUCK",
+        "input"
+      ],
+      [
+        "6",
+        "OUT",
+        "IINPUT_RAW",
+        "output"
+      ]
+    ],
+    "group": 3,
+    "notes": ""
+  },
+  {
+    "ref": "R8",
+    "val": "53.6 kΩ 0.1%",
+    "foot": "0603",
+    "x": 37,
+    "y": 38,
+    "pins": [
+      [
+        "1",
+        "1",
+        "VIN_PROTECTED",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "DIV_IN",
+        "passive"
+      ]
+    ],
+    "group": 3,
+    "notes": ""
+  },
+  {
+    "ref": "R9",
+    "val": "10 kΩ 0.1%",
+    "foot": "0603",
+    "x": 41,
+    "y": 38,
+    "pins": [
+      [
+        "1",
+        "1",
+        "DIV_IN",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "GND",
+        "passive"
+      ]
+    ],
+    "group": 3,
+    "notes": ""
+  },
+  {
+    "ref": "R10",
+    "val": "15 kΩ 0.1%",
+    "foot": "0603",
+    "x": 58,
+    "y": 33,
+    "pins": [
+      [
+        "1",
+        "1",
+        "OUT_5V",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "DIV_OUT",
+        "passive"
+      ]
+    ],
+    "group": 3,
+    "notes": ""
+  },
+  {
+    "ref": "R11",
+    "val": "12.1 kΩ 0.1%",
+    "foot": "0603",
+    "x": 62,
+    "y": 33,
+    "pins": [
+      [
+        "1",
+        "1",
+        "DIV_OUT",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "GND",
+        "passive"
+      ]
+    ],
+    "group": 3,
+    "notes": ""
+  },
+  {
+    "ref": "C11",
+    "val": "10 nF",
+    "foot": "0603",
+    "x": 39,
+    "y": 35,
+    "pins": [
+      [
+        "1",
+        "1",
+        "DIV_IN",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "GND",
+        "passive"
+      ]
+    ],
+    "group": 3,
+    "notes": ""
+  },
+  {
+    "ref": "C12",
+    "val": "10 nF",
+    "foot": "0603",
+    "x": 61,
+    "y": 35,
+    "pins": [
+      [
+        "1",
+        "1",
+        "DIV_OUT",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "GND",
+        "passive"
+      ]
+    ],
+    "group": 3,
+    "notes": ""
+  },
+  {
+    "ref": "U4",
+    "val": "TLV9062IDR",
+    "foot": "soic",
+    "x": 49,
+    "y": 39,
+    "pins": [
+      [
+        "1",
+        "OUT A",
+        "VBUF_IN",
+        "output"
+      ],
+      [
+        "2",
+        "IN- A",
+        "VBUF_IN",
+        "input"
+      ],
+      [
+        "3",
+        "IN+ A",
+        "DIV_IN",
+        "input"
+      ],
+      [
+        "4",
+        "V-",
+        "GND",
+        "power_in"
+      ],
+      [
+        "5",
+        "IN+ B",
+        "DIV_OUT",
+        "input"
+      ],
+      [
+        "6",
+        "IN- B",
+        "VBUF_OUT",
+        "input"
+      ],
+      [
+        "7",
+        "OUT B",
+        "VBUF_OUT",
+        "output"
+      ],
+      [
+        "8",
+        "V+",
+        "V3V3",
+        "power_in"
+      ]
+    ],
+    "group": 3,
+    "notes": ""
+  },
+  {
+    "ref": "U5",
+    "val": "ADS1115IDGSR",
+    "foot": "dgs",
+    "x": 65,
+    "y": 42,
+    "pins": [
+      [
+        "1",
+        "ADDR",
+        "GND",
+        "input"
+      ],
+      [
+        "2",
+        "ALERT",
+        null,
+        "open_collector"
+      ],
+      [
+        "3",
+        "GND",
+        "GND",
+        "power_in"
+      ],
+      [
+        "4",
+        "AIN0",
+        "AIN0",
+        "input"
+      ],
+      [
+        "5",
+        "AIN1",
+        "AIN1",
+        "input"
+      ],
+      [
+        "6",
+        "AIN2",
+        "AIN2",
+        "input"
+      ],
+      [
+        "7",
+        "AIN3",
+        "AIN3",
+        "input"
+      ],
+      [
+        "8",
+        "VDD",
+        "V3V3",
+        "power_in"
+      ],
+      [
+        "9",
+        "SDA",
+        "SDA",
+        "bidirectional"
+      ],
+      [
+        "10",
+        "SCL",
+        "SCL",
+        "input"
+      ]
+    ],
+    "group": 4,
+    "notes": ""
+  },
+  {
+    "ref": "R12",
+    "val": "1 kΩ isolator",
+    "foot": "0603",
+    "x": 46,
+    "y": 46,
+    "pins": [
+      [
+        "1",
+        "1",
+        "VBUF_IN",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "AIN0",
+        "passive"
+      ]
+    ],
+    "group": 4,
+    "notes": ""
+  },
+  {
+    "ref": "C13",
+    "val": "10 µF X7R",
+    "foot": "0805",
+    "x": 46,
+    "y": 50,
+    "pins": [
+      [
+        "1",
+        "1",
+        "AIN0",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "GND",
+        "passive"
+      ]
+    ],
+    "group": 4,
+    "notes": "Select effective C near 10 µF at operating bias"
+  },
+  {
+    "ref": "R13",
+    "val": "1 kΩ isolator",
+    "foot": "0603",
+    "x": 51,
+    "y": 46,
+    "pins": [
+      [
+        "1",
+        "1",
+        "VBUF_OUT",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "AIN1",
+        "passive"
+      ]
+    ],
+    "group": 4,
+    "notes": ""
+  },
+  {
+    "ref": "C14",
+    "val": "10 µF X7R",
+    "foot": "0805",
+    "x": 51,
+    "y": 50,
+    "pins": [
+      [
+        "1",
+        "1",
+        "AIN1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "GND",
+        "passive"
+      ]
+    ],
+    "group": 4,
+    "notes": "Select effective C near 10 µF at operating bias"
+  },
+  {
+    "ref": "R14",
+    "val": "1 kΩ isolator",
+    "foot": "0603",
+    "x": 56,
+    "y": 46,
+    "pins": [
+      [
+        "1",
+        "1",
+        "ILOAD_RAW",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "AIN2",
+        "passive"
+      ]
+    ],
+    "group": 4,
+    "notes": ""
+  },
+  {
+    "ref": "C15",
+    "val": "10 µF X7R",
+    "foot": "0805",
+    "x": 56,
+    "y": 50,
+    "pins": [
+      [
+        "1",
+        "1",
+        "AIN2",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "GND",
+        "passive"
+      ]
+    ],
+    "group": 4,
+    "notes": "Select effective C near 10 µF at operating bias"
+  },
+  {
+    "ref": "R15",
+    "val": "1 kΩ isolator",
+    "foot": "0603",
+    "x": 61,
+    "y": 46,
+    "pins": [
+      [
+        "1",
+        "1",
+        "IINPUT_RAW",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "AIN3",
+        "passive"
+      ]
+    ],
+    "group": 4,
+    "notes": ""
+  },
+  {
+    "ref": "C16",
+    "val": "10 µF X7R",
+    "foot": "0805",
+    "x": 61,
+    "y": 50,
+    "pins": [
+      [
+        "1",
+        "1",
+        "AIN3",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "GND",
+        "passive"
+      ]
+    ],
+    "group": 4,
+    "notes": "Select effective C near 10 µF at operating bias"
+  },
+  {
+    "ref": "U6",
+    "val": "TMP117AIDRVR",
+    "foot": "drv",
+    "x": 74,
+    "y": 30,
+    "pins": [
+      [
+        "1",
+        "SCL",
+        "SCL",
+        "input"
+      ],
+      [
+        "2",
+        "GND",
+        "GND",
+        "power_in"
+      ],
+      [
+        "3",
+        "ALERT",
+        null,
+        "open_collector"
+      ],
+      [
+        "4",
+        "ADD0",
+        "V3V3",
+        "input"
+      ],
+      [
+        "5",
+        "V+",
+        "V3V3",
+        "power_in"
+      ],
+      [
+        "6",
+        "SDA",
+        "SDA",
+        "bidirectional"
+      ],
+      [
+        "7",
+        "EP",
+        null,
+        "no_connect"
+      ]
+    ],
+    "group": 4,
+    "notes": ""
+  },
+  {
+    "ref": "C17",
+    "val": "100 nF bypass",
+    "foot": "0603",
+    "x": 76,
+    "y": 24,
+    "pins": [
+      [
+        "1",
+        "1",
+        "V3V3",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "GND",
+        "passive"
+      ]
+    ],
+    "group": 4,
+    "notes": ""
+  },
+  {
+    "ref": "C18",
+    "val": "100 nF bypass",
+    "foot": "0603",
+    "x": 31,
+    "y": 34,
+    "pins": [
+      [
+        "1",
+        "1",
+        "V3V3",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "GND",
+        "passive"
+      ]
+    ],
+    "group": 4,
+    "notes": ""
+  },
+  {
+    "ref": "C19",
+    "val": "100 nF bypass",
+    "foot": "0603",
+    "x": 51,
+    "y": 35,
+    "pins": [
+      [
+        "1",
+        "1",
+        "V3V3",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "GND",
+        "passive"
+      ]
+    ],
+    "group": 4,
+    "notes": ""
+  },
+  {
+    "ref": "C20",
+    "val": "100 nF bypass",
+    "foot": "0603",
+    "x": 69,
+    "y": 44,
+    "pins": [
+      [
+        "1",
+        "1",
+        "V3V3",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "GND",
+        "passive"
+      ]
+    ],
+    "group": 4,
+    "notes": ""
+  },
+  {
+    "ref": "C21",
+    "val": "100 nF bypass",
+    "foot": "0603",
+    "x": 77,
+    "y": 30,
+    "pins": [
+      [
+        "1",
+        "1",
+        "V3V3",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "GND",
+        "passive"
+      ]
+    ],
+    "group": 4,
+    "notes": ""
+  },
+  {
+    "ref": "R16",
+    "val": "2.2 kΩ pull-up",
+    "foot": "0603",
+    "x": 74,
+    "y": 41,
+    "pins": [
+      [
+        "1",
+        "1",
+        "V3V3",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "SDA",
+        "passive"
+      ]
+    ],
+    "group": 4,
+    "notes": ""
+  },
+  {
+    "ref": "R17",
+    "val": "2.2 kΩ pull-up",
+    "foot": "0603",
+    "x": 77,
+    "y": 41,
+    "pins": [
+      [
+        "1",
+        "1",
+        "V3V3",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "SCL",
+        "passive"
+      ]
+    ],
+    "group": 4,
+    "notes": ""
+  },
+  {
+    "ref": "J3",
+    "val": "MSPM0G3507 MCU harness",
+    "foot": "header6",
+    "x": 76.7,
+    "y": 47.9,
+    "pins": [
+      [
+        "1",
+        "1",
+        "V3V3",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "GND",
+        "passive"
+      ],
+      [
+        "3",
+        "3",
+        "SCL",
+        "passive"
+      ],
+      [
+        "4",
+        "4",
+        "SDA",
+        "passive"
+      ],
+      [
+        "5",
+        "5",
+        null,
+        "passive"
+      ],
+      [
+        "6",
+        "6",
+        null,
+        "passive"
+      ]
+    ],
+    "group": 4,
+    "notes": "Provide exactly one power source and verify LaunchPad jumper configuration"
+  },
+  {
+    "ref": "TP1",
+    "val": "VIN_PROTECTED",
+    "foot": "tp",
+    "x": 31,
+    "y": 9,
+    "pins": [
+      [
+        "1",
+        "1",
+        "VIN_PROTECTED",
+        "passive"
+      ]
+    ],
+    "group": 5,
+    "notes": ""
+  },
+  {
+    "ref": "TP2",
+    "val": "REG_5V",
+    "foot": "tp",
+    "x": 63,
+    "y": 10,
+    "pins": [
+      [
+        "1",
+        "1",
+        "REG_5V",
+        "passive"
+      ]
+    ],
+    "group": 5,
+    "notes": ""
+  },
+  {
+    "ref": "TP3",
+    "val": "OUT_5V",
+    "foot": "tp",
+    "x": 76,
+    "y": 10,
+    "pins": [
+      [
+        "1",
+        "1",
+        "OUT_5V",
+        "passive"
+      ]
+    ],
+    "group": 5,
+    "notes": ""
+  },
+  {
+    "ref": "TP4",
+    "val": "V3V3",
+    "foot": "tp",
+    "x": 14,
+    "y": 43,
+    "pins": [
+      [
+        "1",
+        "1",
+        "V3V3",
+        "passive"
+      ]
+    ],
+    "group": 5,
+    "notes": ""
+  },
+  {
+    "ref": "TP5",
+    "val": "SW",
+    "foot": "tp",
+    "x": 48.4,
+    "y": 10,
+    "pins": [
+      [
+        "1",
+        "1",
+        "SW",
+        "passive"
+      ]
+    ],
+    "group": 5,
+    "notes": ""
+  },
+  {
+    "ref": "TP6",
+    "val": "GND",
+    "foot": "tp",
+    "x": 13,
+    "y": 22,
+    "pins": [
+      [
+        "1",
+        "1",
+        "GND",
+        "passive"
+      ]
+    ],
+    "group": 5,
+    "notes": ""
+  }
+]

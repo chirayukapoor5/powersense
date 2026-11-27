@@ -1,0 +1,819 @@
+[
+  {
+    "name": "brownout",
+    "category": "SOFTWARE-IN-THE-LOOP",
+    "onset_ms": 50,
+    "latency_ms": 20,
+    "events": [
+      {
+        "ms": "0",
+        "vin_v": "12",
+        "vout_v": "5",
+        "load_a": "1.6",
+        "input_a": "0.72",
+        "board_c": "32",
+        "state": "NORMAL",
+        "active": "0",
+        "latched": "0",
+        "mean_a": "1.6",
+        "ewma_a": "1.6"
+      },
+      {
+        "ms": "70",
+        "vin_v": "8.2",
+        "vout_v": "5",
+        "load_a": "1.6",
+        "input_a": "0.72",
+        "board_c": "32",
+        "state": "FAULT",
+        "active": "1",
+        "latched": "1",
+        "mean_a": "1.6",
+        "ewma_a": "1.6"
+      },
+      {
+        "ms": "80",
+        "vin_v": "8.2",
+        "vout_v": "5",
+        "load_a": "1.6",
+        "input_a": "0.72",
+        "board_c": "32",
+        "state": "SAFE",
+        "active": "1",
+        "latched": "1",
+        "mean_a": "1.6",
+        "ewma_a": "1.6"
+      }
+    ],
+    "passed": true,
+    "expected_mask": 1
+  },
+  {
+    "name": "undervoltage",
+    "category": "SOFTWARE-IN-THE-LOOP",
+    "onset_ms": 50,
+    "latency_ms": 20,
+    "events": [
+      {
+        "ms": "0",
+        "vin_v": "12",
+        "vout_v": "5",
+        "load_a": "1.6",
+        "input_a": "0.72",
+        "board_c": "32",
+        "state": "NORMAL",
+        "active": "0",
+        "latched": "0",
+        "mean_a": "1.6",
+        "ewma_a": "1.6"
+      },
+      {
+        "ms": "70",
+        "vin_v": "12",
+        "vout_v": "4.4",
+        "load_a": "1.6",
+        "input_a": "0.72",
+        "board_c": "32",
+        "state": "FAULT",
+        "active": "2",
+        "latched": "2",
+        "mean_a": "1.6",
+        "ewma_a": "1.6"
+      },
+      {
+        "ms": "80",
+        "vin_v": "12",
+        "vout_v": "4.4",
+        "load_a": "1.6",
+        "input_a": "0.72",
+        "board_c": "32",
+        "state": "SAFE",
+        "active": "2",
+        "latched": "2",
+        "mean_a": "1.6",
+        "ewma_a": "1.6"
+      }
+    ],
+    "passed": true,
+    "expected_mask": 2
+  },
+  {
+    "name": "overvoltage",
+    "category": "SOFTWARE-IN-THE-LOOP",
+    "onset_ms": 50,
+    "latency_ms": 20,
+    "events": [
+      {
+        "ms": "0",
+        "vin_v": "12",
+        "vout_v": "5",
+        "load_a": "1.6",
+        "input_a": "0.72",
+        "board_c": "32",
+        "state": "NORMAL",
+        "active": "0",
+        "latched": "0",
+        "mean_a": "1.6",
+        "ewma_a": "1.6"
+      },
+      {
+        "ms": "70",
+        "vin_v": "12",
+        "vout_v": "5.45",
+        "load_a": "1.6",
+        "input_a": "0.72",
+        "board_c": "32",
+        "state": "FAULT",
+        "active": "4",
+        "latched": "4",
+        "mean_a": "1.6",
+        "ewma_a": "1.6"
+      },
+      {
+        "ms": "80",
+        "vin_v": "12",
+        "vout_v": "5.45",
+        "load_a": "1.6",
+        "input_a": "0.72",
+        "board_c": "32",
+        "state": "SAFE",
+        "active": "4",
+        "latched": "4",
+        "mean_a": "1.6",
+        "ewma_a": "1.6"
+      }
+    ],
+    "passed": true,
+    "expected_mask": 4
+  },
+  {
+    "name": "overload",
+    "category": "SOFTWARE-IN-THE-LOOP",
+    "onset_ms": 50,
+    "latency_ms": 20,
+    "events": [
+      {
+        "ms": "0",
+        "vin_v": "12",
+        "vout_v": "5",
+        "load_a": "1.6",
+        "input_a": "0.72",
+        "board_c": "32",
+        "state": "NORMAL",
+        "active": "0",
+        "latched": "0",
+        "mean_a": "1.6",
+        "ewma_a": "1.6"
+      },
+      {
+        "ms": "70",
+        "vin_v": "12",
+        "vout_v": "5",
+        "load_a": "2.3",
+        "input_a": "0.72",
+        "board_c": "32",
+        "state": "FAULT",
+        "active": "8",
+        "latched": "8",
+        "mean_a": "2.02",
+        "ewma_a": "2.10776"
+      },
+      {
+        "ms": "80",
+        "vin_v": "12",
+        "vout_v": "5",
+        "load_a": "2.3",
+        "input_a": "0.72",
+        "board_c": "32",
+        "state": "SAFE",
+        "active": "8",
+        "latched": "8",
+        "mean_a": "2.16",
+        "ewma_a": "2.17505"
+      }
+    ],
+    "passed": true,
+    "expected_mask": 8
+  },
+  {
+    "name": "brief-spike",
+    "category": "SOFTWARE-IN-THE-LOOP",
+    "onset_ms": 50,
+    "latency_ms": null,
+    "events": [
+      {
+        "ms": "0",
+        "vin_v": "12",
+        "vout_v": "5",
+        "load_a": "1.6",
+        "input_a": "0.72",
+        "board_c": "32",
+        "state": "NORMAL",
+        "active": "0",
+        "latched": "0",
+        "mean_a": "1.6",
+        "ewma_a": "1.6"
+      }
+    ],
+    "passed": true,
+    "expected_mask": 0
+  },
+  {
+    "name": "warming",
+    "category": "SOFTWARE-IN-THE-LOOP",
+    "onset_ms": 100,
+    "latency_ms": 20,
+    "events": [
+      {
+        "ms": "0",
+        "vin_v": "12",
+        "vout_v": "5",
+        "load_a": "1.6",
+        "input_a": "0.72",
+        "board_c": "32",
+        "state": "NORMAL",
+        "active": "0",
+        "latched": "0",
+        "mean_a": "1.6",
+        "ewma_a": "1.6"
+      },
+      {
+        "ms": "70",
+        "vin_v": "12",
+        "vout_v": "5",
+        "load_a": "1.6",
+        "input_a": "0.72",
+        "board_c": "70",
+        "state": "WARNING",
+        "active": "2048",
+        "latched": "0",
+        "mean_a": "1.6",
+        "ewma_a": "1.6"
+      },
+      {
+        "ms": "120",
+        "vin_v": "12",
+        "vout_v": "5",
+        "load_a": "1.6",
+        "input_a": "0.72",
+        "board_c": "83",
+        "state": "FAULT",
+        "active": "2064",
+        "latched": "16",
+        "mean_a": "1.6",
+        "ewma_a": "1.6"
+      },
+      {
+        "ms": "130",
+        "vin_v": "12",
+        "vout_v": "5",
+        "load_a": "1.6",
+        "input_a": "0.72",
+        "board_c": "83",
+        "state": "SAFE",
+        "active": "2064",
+        "latched": "16",
+        "mean_a": "1.6",
+        "ewma_a": "1.6"
+      }
+    ],
+    "passed": true,
+    "expected_mask": 16
+  },
+  {
+    "name": "stuck-reported",
+    "category": "SOFTWARE-IN-THE-LOOP",
+    "onset_ms": 50,
+    "latency_ms": 20,
+    "events": [
+      {
+        "ms": "0",
+        "vin_v": "12",
+        "vout_v": "5",
+        "load_a": "1.6",
+        "input_a": "0.72",
+        "board_c": "32",
+        "state": "NORMAL",
+        "active": "0",
+        "latched": "0",
+        "mean_a": "1.6",
+        "ewma_a": "1.6"
+      },
+      {
+        "ms": "70",
+        "vin_v": "12",
+        "vout_v": "5",
+        "load_a": "1.6",
+        "input_a": "0.72",
+        "board_c": "32",
+        "state": "FAULT",
+        "active": "512",
+        "latched": "512",
+        "mean_a": "1.6",
+        "ewma_a": "1.6"
+      },
+      {
+        "ms": "80",
+        "vin_v": "12",
+        "vout_v": "5",
+        "load_a": "1.6",
+        "input_a": "0.72",
+        "board_c": "32",
+        "state": "SAFE",
+        "active": "512",
+        "latched": "512",
+        "mean_a": "1.6",
+        "ewma_a": "1.6"
+      }
+    ],
+    "passed": true,
+    "expected_mask": 512
+  },
+  {
+    "name": "adc-saturation",
+    "category": "SOFTWARE-IN-THE-LOOP",
+    "onset_ms": 50,
+    "latency_ms": 20,
+    "events": [
+      {
+        "ms": "0",
+        "vin_v": "12",
+        "vout_v": "5",
+        "load_a": "1.6",
+        "input_a": "0.72",
+        "board_c": "32",
+        "state": "NORMAL",
+        "active": "0",
+        "latched": "0",
+        "mean_a": "1.6",
+        "ewma_a": "1.6"
+      },
+      {
+        "ms": "70",
+        "vin_v": "12",
+        "vout_v": "5",
+        "load_a": "1.6",
+        "input_a": "0.72",
+        "board_c": "32",
+        "state": "FAULT",
+        "active": "128",
+        "latched": "128",
+        "mean_a": "1.6",
+        "ewma_a": "1.6"
+      },
+      {
+        "ms": "80",
+        "vin_v": "12",
+        "vout_v": "5",
+        "load_a": "1.6",
+        "input_a": "0.72",
+        "board_c": "32",
+        "state": "SAFE",
+        "active": "128",
+        "latched": "128",
+        "mean_a": "1.6",
+        "ewma_a": "1.6"
+      }
+    ],
+    "passed": true,
+    "expected_mask": 128
+  },
+  {
+    "name": "link-failure",
+    "category": "SOFTWARE-IN-THE-LOOP",
+    "onset_ms": 50,
+    "latency_ms": 20,
+    "events": [
+      {
+        "ms": "0",
+        "vin_v": "12",
+        "vout_v": "5",
+        "load_a": "1.6",
+        "input_a": "0.72",
+        "board_c": "32",
+        "state": "NORMAL",
+        "active": "0",
+        "latched": "0",
+        "mean_a": "1.6",
+        "ewma_a": "1.6"
+      },
+      {
+        "ms": "70",
+        "vin_v": "12",
+        "vout_v": "5",
+        "load_a": "1.6",
+        "input_a": "0.72",
+        "board_c": "32",
+        "state": "FAULT",
+        "active": "1024",
+        "latched": "1024",
+        "mean_a": "1.6",
+        "ewma_a": "1.6"
+      },
+      {
+        "ms": "80",
+        "vin_v": "12",
+        "vout_v": "5",
+        "load_a": "1.6",
+        "input_a": "0.72",
+        "board_c": "32",
+        "state": "SAFE",
+        "active": "1024",
+        "latched": "1024",
+        "mean_a": "1.6",
+        "ewma_a": "1.6"
+      }
+    ],
+    "passed": true,
+    "expected_mask": 1024
+  },
+  {
+    "name": "i2c-failure",
+    "category": "SOFTWARE-IN-THE-LOOP",
+    "onset_ms": 50,
+    "latency_ms": 20,
+    "events": [
+      {
+        "ms": "0",
+        "vin_v": "12",
+        "vout_v": "5",
+        "load_a": "1.6",
+        "input_a": "0.72",
+        "board_c": "32",
+        "state": "NORMAL",
+        "active": "0",
+        "latched": "0",
+        "mean_a": "1.6",
+        "ewma_a": "1.6"
+      },
+      {
+        "ms": "70",
+        "vin_v": "12",
+        "vout_v": "5",
+        "load_a": "1.6",
+        "input_a": "0.72",
+        "board_c": "32",
+        "state": "FAULT",
+        "active": "64",
+        "latched": "64",
+        "mean_a": "1.6",
+        "ewma_a": "1.6"
+      },
+      {
+        "ms": "80",
+        "vin_v": "12",
+        "vout_v": "5",
+        "load_a": "1.6",
+        "input_a": "0.72",
+        "board_c": "32",
+        "state": "SAFE",
+        "active": "64",
+        "latched": "64",
+        "mean_a": "1.6",
+        "ewma_a": "1.6"
+      }
+    ],
+    "passed": true,
+    "expected_mask": 64
+  },
+  {
+    "name": "noisy",
+    "category": "SOFTWARE-IN-THE-LOOP",
+    "onset_ms": 50,
+    "latency_ms": null,
+    "events": [
+      {
+        "ms": "0",
+        "vin_v": "12",
+        "vout_v": "5",
+        "load_a": "1.6",
+        "input_a": "0.72",
+        "board_c": "32",
+        "state": "NORMAL",
+        "active": "0",
+        "latched": "0",
+        "mean_a": "1.6",
+        "ewma_a": "1.6"
+      }
+    ],
+    "passed": true,
+    "expected_mask": 0
+  },
+  {
+    "name": "recovery",
+    "category": "SOFTWARE-IN-THE-LOOP",
+    "onset_ms": 50,
+    "latency_ms": 20,
+    "events": [
+      {
+        "ms": "0",
+        "vin_v": "12",
+        "vout_v": "5",
+        "load_a": "1.6",
+        "input_a": "0.72",
+        "board_c": "32",
+        "state": "NORMAL",
+        "active": "0",
+        "latched": "0",
+        "mean_a": "1.6",
+        "ewma_a": "1.6"
+      },
+      {
+        "ms": "70",
+        "vin_v": "12",
+        "vout_v": "4.4",
+        "load_a": "1.6",
+        "input_a": "0.72",
+        "board_c": "32",
+        "state": "FAULT",
+        "active": "2",
+        "latched": "2",
+        "mean_a": "1.6",
+        "ewma_a": "1.6"
+      },
+      {
+        "ms": "80",
+        "vin_v": "12",
+        "vout_v": "4.4",
+        "load_a": "1.6",
+        "input_a": "0.72",
+        "board_c": "32",
+        "state": "SAFE",
+        "active": "2",
+        "latched": "2",
+        "mean_a": "1.6",
+        "ewma_a": "1.6"
+      },
+      {
+        "ms": "140",
+        "vin_v": "12",
+        "vout_v": "5",
+        "load_a": "1.6",
+        "input_a": "0.72",
+        "board_c": "32",
+        "state": "RECOVERY",
+        "active": "0",
+        "latched": "0",
+        "mean_a": "1.6",
+        "ewma_a": "1.6"
+      },
+      {
+        "ms": "150",
+        "vin_v": "12",
+        "vout_v": "5",
+        "load_a": "1.6",
+        "input_a": "0.72",
+        "board_c": "32",
+        "state": "NORMAL",
+        "active": "0",
+        "latched": "0",
+        "mean_a": "1.6",
+        "ewma_a": "1.6"
+      }
+    ],
+    "passed": true,
+    "expected_mask": 2
+  },
+  {
+    "name": "persistent",
+    "category": "SOFTWARE-IN-THE-LOOP",
+    "onset_ms": 50,
+    "latency_ms": 20,
+    "events": [
+      {
+        "ms": "0",
+        "vin_v": "12",
+        "vout_v": "5",
+        "load_a": "1.6",
+        "input_a": "0.72",
+        "board_c": "32",
+        "state": "NORMAL",
+        "active": "0",
+        "latched": "0",
+        "mean_a": "1.6",
+        "ewma_a": "1.6"
+      },
+      {
+        "ms": "70",
+        "vin_v": "12",
+        "vout_v": "4.4",
+        "load_a": "1.6",
+        "input_a": "0.72",
+        "board_c": "32",
+        "state": "FAULT",
+        "active": "2",
+        "latched": "2",
+        "mean_a": "1.6",
+        "ewma_a": "1.6"
+      },
+      {
+        "ms": "80",
+        "vin_v": "12",
+        "vout_v": "4.4",
+        "load_a": "1.6",
+        "input_a": "0.72",
+        "board_c": "32",
+        "state": "SAFE",
+        "active": "2",
+        "latched": "2",
+        "mean_a": "1.6",
+        "ewma_a": "1.6"
+      }
+    ],
+    "passed": true,
+    "expected_mask": 2
+  },
+  {
+    "name": "multiple",
+    "category": "SOFTWARE-IN-THE-LOOP",
+    "onset_ms": 50,
+    "latency_ms": 20,
+    "events": [
+      {
+        "ms": "0",
+        "vin_v": "12",
+        "vout_v": "5",
+        "load_a": "1.6",
+        "input_a": "0.72",
+        "board_c": "32",
+        "state": "NORMAL",
+        "active": "0",
+        "latched": "0",
+        "mean_a": "1.6",
+        "ewma_a": "1.6"
+      },
+      {
+        "ms": "70",
+        "vin_v": "12",
+        "vout_v": "4.4",
+        "load_a": "2.3",
+        "input_a": "0.72",
+        "board_c": "32",
+        "state": "FAULT",
+        "active": "10",
+        "latched": "10",
+        "mean_a": "2.02",
+        "ewma_a": "2.10776"
+      },
+      {
+        "ms": "80",
+        "vin_v": "12",
+        "vout_v": "4.4",
+        "load_a": "2.3",
+        "input_a": "0.72",
+        "board_c": "32",
+        "state": "SAFE",
+        "active": "10",
+        "latched": "10",
+        "mean_a": "2.16",
+        "ewma_a": "2.17505"
+      }
+    ],
+    "passed": true,
+    "expected_mask": 10
+  },
+  {
+    "name": "threshold",
+    "category": "SOFTWARE-IN-THE-LOOP",
+    "onset_ms": 50,
+    "latency_ms": null,
+    "events": [
+      {
+        "ms": "0",
+        "vin_v": "12",
+        "vout_v": "5",
+        "load_a": "1.6",
+        "input_a": "0.72",
+        "board_c": "32",
+        "state": "NORMAL",
+        "active": "0",
+        "latched": "0",
+        "mean_a": "1.6",
+        "ewma_a": "1.6"
+      }
+    ],
+    "passed": true,
+    "expected_mask": 0
+  },
+  {
+    "name": "missing",
+    "category": "SOFTWARE-IN-THE-LOOP",
+    "onset_ms": 40,
+    "latency_ms": 35,
+    "events": [
+      {
+        "ms": "0",
+        "vin_v": "12",
+        "vout_v": "5",
+        "load_a": "1",
+        "input_a": "0.45",
+        "board_c": "30",
+        "state": "NORMAL",
+        "active": "0",
+        "latched": "0",
+        "mean_a": "1",
+        "ewma_a": "1"
+      },
+      {
+        "ms": "75",
+        "vin_v": "",
+        "vout_v": "",
+        "load_a": "",
+        "input_a": "",
+        "board_c": "",
+        "state": "FAULT",
+        "active": "32",
+        "latched": "32",
+        "mean_a": "",
+        "ewma_a": ""
+      },
+      {
+        "ms": "85",
+        "vin_v": "",
+        "vout_v": "",
+        "load_a": "",
+        "input_a": "",
+        "board_c": "",
+        "state": "SAFE",
+        "active": "32",
+        "latched": "32",
+        "mean_a": "",
+        "ewma_a": ""
+      }
+    ],
+    "passed": true,
+    "expected_mask": 32
+  },
+  {
+    "name": "spice-nominal",
+    "category": "SOFTWARE-IN-THE-LOOP \u00b7 BEHAVIOURAL SIMULATION ADC proxies \u00b7 analytical DC settling extension",
+    "onset_ms": 0,
+    "latency_ms": null,
+    "events": [
+      {
+        "ms": "0",
+        "vin_v": "11.991",
+        "vout_v": "4.97067",
+        "load_a": "1.9985",
+        "input_a": "0.8695",
+        "board_c": "30",
+        "state": "NORMAL",
+        "active": "0",
+        "latched": "0",
+        "mean_a": "1.9985",
+        "ewma_a": "1.9985"
+      }
+    ],
+    "passed": true,
+    "expected_mask": 0
+  },
+  {
+    "name": "spice-adc-clip",
+    "category": "SOFTWARE-IN-THE-LOOP \u00b7 BEHAVIOURAL SIMULATION ADC proxies \u00b7 analytical DC settling extension",
+    "onset_ms": 0,
+    "latency_ms": 20,
+    "events": [
+      {
+        "ms": "0",
+        "vin_v": "11.991",
+        "vout_v": "4.92559",
+        "load_a": "3.2575",
+        "input_a": "1.80138",
+        "board_c": "30",
+        "state": "INITIALISING",
+        "active": "0",
+        "latched": "0",
+        "mean_a": "0",
+        "ewma_a": "0"
+      },
+      {
+        "ms": "20",
+        "vin_v": "11.9989",
+        "vout_v": "4.92923",
+        "load_a": "3.25962",
+        "input_a": "1.80262",
+        "board_c": "30",
+        "state": "FAULT",
+        "active": "128",
+        "latched": "128",
+        "mean_a": "0",
+        "ewma_a": "0"
+      },
+      {
+        "ms": "30",
+        "vin_v": "11.9997",
+        "vout_v": "4.92951",
+        "load_a": "3.25988",
+        "input_a": "1.80275",
+        "board_c": "30",
+        "state": "SAFE",
+        "active": "128",
+        "latched": "128",
+        "mean_a": "0",
+        "ewma_a": "0"
+      }
+    ],
+    "passed": true,
+    "expected_mask": 128
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "category": "NOT VERIFIED",
+  "test_id": "VA-01",
+  "status": "BLOCKED",
+  "device": "LMR33630A",
+  "model": "TI SNVMBF9A Final 1.10 (12 March 2018)",
+  "model_sha256": "ec7ce6ec98f5cc8ae52398b1d6bacff46a167728567a5158ce51e5b0f5d3e781",
+  "tool_version": "ngspice-47 / Windows x64",
+  "command": "ngspice -b -o vendor.log vendor.cir",
+  "pin_mapping": [
+    "AGND",
+    "BOOT",
+    "EN",
+    "FB",
+    "PG",
+    "PGND",
+    "SW",
+    "VCC",
+    "VIN"
+  ],
+  "expected": "Complete 9 ms nominal transient and evaluate the late-window output",
+  "unmodified_actual": "PSpice compatibility mode failed to parse a spaced decimal literal at model line 262; ngspice exit 1.",
+  "syntax_experiment": "Normalizing the literal in a private working copy enabled parsing. Limited-vector and UIC/Gear attempts each continued solving without generating a complete waveform. The processes were stopped after several minutes.",
+  "native_pspice": "NOT EXECUTED",
+  "artifact": "simulation/pspice/vendor.cir",
+  "license": "Vendor library excluded from repository."
+}

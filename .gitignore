@@ -1,0 +1,14 @@
+.venv/
+build/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+node_modules/
+web/dist/
+web/test-results/
+web/playwright-report/
+*.kicad_prl
+*.lck
+.ipynb_checkpoints/

@@ -1,0 +1,163 @@
+{
+  "design": {
+    "ideal_duty": 0.41800535475234274,
+    "nonideal_duty": 0.4339802725546538,
+    "inductor_ripple_a": 0.8949434991698489,
+    "peak_a": 2.4474717495849245,
+    "saturation_margin_a": 1.5525282504150755,
+    "input_cap_rms_a": 0.9912444614484204,
+    "input_min_f_200mv": 6.141034889701056e-06,
+    "output_min_f_25mv": 1.1186793739623112e-05,
+    "ripple_vpp": 0.009607082866088454,
+    "rail_v": 5.016064257028113,
+    "terminal_v": 4.976064257028113,
+    "load_drop_v": 0.04,
+    "fet_w": 0.2474593457791769,
+    "switching_w": 0.09600000000000002,
+    "inductor_copper_w": 0.14233602794456027,
+    "shunt_w": 0.08,
+    "housekeeping_w": 0.30000000000000004,
+    "other_w": 0.15,
+    "catch_diode_w": 0.0,
+    "loss_w": 1.0157953737237373,
+    "efficiency": 0.9073848994470597,
+    "buck_junction_c": 46.68604859740049,
+    "ldo_junction_c": 38.225
+  },
+  "sensing": {
+    "current_worst_fraction_at_100ma": 0.020874999999999998,
+    "current_min_a_for_2pct": 0.10729166666666666,
+    "voltage_worst_fraction_at_9v": 0.005939833333333334,
+    "voltage_worst_fraction_at_4_9v": 0.005431291111485917,
+    "adc_lsb_v": 0.000125,
+    "current_lsb_a": 0.000125,
+    "slot_budget_ms": 1.7419896640826873,
+    "frame_budget_ms": 7.967958656330749,
+    "anti_alias_pole_hz": 15.915494309189533
+  },
+  "tolerance": {
+    "seed": 20261127,
+    "count": 4096,
+    "results": {
+      "terminal_v": {
+        "p025_median_p975": [
+          4.928219541270446,
+          4.976403850587747,
+          5.023985255389495
+        ],
+        "sensitivity_spearman": {
+          "reference": 0.9938092399773106,
+          "feedback_top": 0.06477269572946479,
+          "feedback_bottom": -0.0622991977023414,
+          "capacitance": 0.00571608094342908,
+          "esr": 0.004840633538365873,
+          "inductance": -0.01974707458989022,
+          "shunt": 0.012848525841073743,
+          "sense_gain": 0.010526953834318599,
+          "sense_offset": -0.022009505630571732,
+          "switch_time": 0.024694985144752126,
+          "winding": -0.012238771860284173,
+          "thermal_resistance": 0.011276839449273166
+        }
+      },
+      "ripple_vpp": {
+        "p025_median_p975": [
+          0.006183722221258057,
+          0.009672777589293136,
+          0.01424932119203485
+        ],
+        "sensitivity_spearman": {
+          "reference": 0.010344505111731895,
+          "feedback_top": 0.013827738419617768,
+          "feedback_bottom": 0.0053817124869018785,
+          "capacitance": -0.3667086603533051,
+          "esr": 0.7463928910616274,
+          "inductance": -0.5251882662876035,
+          "shunt": -0.007599362683351349,
+          "sense_gain": -0.013063937971454144,
+          "sense_offset": -0.032063133713827054,
+          "switch_time": 0.0004872292337777754,
+          "winding": 0.01888880519790904,
+          "thermal_resistance": 0.014145427586331373
+        }
+      },
+      "sense_error_a": {
+        "p025_median_p975": [
+          -0.000840860849090254,
+          1.2785482743449314e-05,
+          0.0008340992839390151
+        ],
+        "sensitivity_spearman": {
+          "reference": -0.01417733609662346,
+          "feedback_top": -0.018737181275318936,
+          "feedback_bottom": -0.0016608763079122488,
+          "capacitance": -0.013447555350739085,
+          "esr": -0.03272760982584863,
+          "inductance": 0.02633667422742318,
+          "shunt": 0.12493046006006138,
+          "sense_gain": 0.37409541605003793,
+          "sense_offset": 0.9258648661247936,
+          "switch_time": 0.009551987737721965,
+          "winding": -0.013509208443192151,
+          "thermal_resistance": -0.0022799245975121617
+        }
+      },
+      "efficiency": {
+        "p025_median_p975": [
+          0.9020129619568152,
+          0.9074720806085862,
+          0.9129054818361385
+        ],
+        "sensitivity_spearman": {
+          "reference": 0.14806210090264163,
+          "feedback_top": 0.02079082276263522,
+          "feedback_bottom": 0.011297077206441148,
+          "capacitance": 0.013905463812360247,
+          "esr": 0.013623282659696501,
+          "inductance": 0.01994251316769127,
+          "shunt": -0.0050104095210937874,
+          "sense_gain": 0.03670218858070678,
+          "sense_offset": -0.014127080646933209,
+          "switch_time": -0.7993369774497734,
+          "winding": -0.5635264943732841,
+          "thermal_resistance": 0.0376683592663845
+        }
+      },
+      "junction_c": {
+        "p025_median_p975": [
+          33.28897434932805,
+          38.99695379379655,
+          45.994607284579544
+        ],
+        "sensitivity_spearman": {
+          "reference": 0.02122724683354031,
+          "feedback_top": -0.017839964669437835,
+          "feedback_bottom": -0.0010137526573428604,
+          "capacitance": 0.010298061507359088,
+          "esr": 0.044952451136854366,
+          "inductance": 0.02838398161490897,
+          "shunt": 0.004152838271839218,
+          "sense_gain": -0.016618951108411766,
+          "sense_offset": 0.002695188727222456,
+          "switch_time": 0.3408876057405088,
+          "winding": -0.0323998180204894,
+          "thermal_resistance": 0.9271701494244763
+        }
+      }
+    },
+    "terminal_worst_v": [
+      4.91791975109228,
+      5.03438546996796
+    ]
+  },
+  "calibration": {
+    "category": "ANALYTICAL \u00b7 synthetic calibration",
+    "slope": 0.9980302035456334,
+    "offset": -0.0008010505581084475,
+    "holdout_residual_ma": [
+      0.03282994090653135,
+      -0.02626395272442572,
+      -0.013131976362101838
+    ]
+  }
+}

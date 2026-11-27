@@ -1,0 +1,57 @@
+PowerSense synchronous buck, transparent behavioural PWM
+* Generic forced-CCM plant and PI controller. Device protections and PFM absent.
+.param lval=8.2u ceff=66u esr=.006 rtop=100k
+Vsource vin 0 12
+Venable enable 0 1
+Vsense vin hi 0
+Shigh hi sw hg 0 HS
+Slow sw 0 lg 0 LS
+.model HS SW(Ron=.075 Roff=100meg Vt=.5 Vh=0)
+.model LS SW(Ron=.05 Roff=100meg Vt=.5 Vh=0)
+Dbody 0 sw BODY
+Dreverse sw hi BODY
+.model BODY D(Is=100n Rs=.06 N=1.2 Cjo=30p)
+L1 sw wind {lval}
+Rwind wind rail 0.035
+Rcap rail cap {esr}
+Cbank cap 0 {ceff} ic=0
+Rfb1 rail fb {rtop}
+Rfb2 fb 0 24.9k
+Vload rail rs 0
+Rshunt rs out .02
+Bload out 0 I=(0.25)*max(0,V(out))/(max(.1,V(out)))
+Rbleed out 0 10meg
+* Disabled stage opens both switches. Bootstrap and loop IC internals are absent.
+Bref ref 0 V=min(1,max(0,time/.0015))
+Berr err 0 V=V(ref)-V(fb)
+Bint 0 integ I=(V(enable)>.5 ? 350*V(err) : -5000*V(integ))
+Cint integ 0 1 ic=0
+Bcmd cmd 0 V=max(.01,min(.90,5*V(ref)/max(5,V(vin))+.65*V(err)+V(integ)))
+Vcarrier ramp 0 PULSE(0 1 0 2.495u 5n 0 2.5u)
+Bhg hg 0 V=(V(enable)>.5 && V(cmd)>V(ramp)+.004 ? 1 : 0)
+Blg lg 0 V=(V(enable)>.5 && V(cmd)<V(ramp)-.004 ? 1 : 0)
+* Linear sense proxies, with one-pole per ADC input and supply clipping.
+Bv_i vi_raw 0 V=max(0,min(3.27,V(vin)*10/63.6+0))
+Bv_o vo_raw 0 V=max(0,min(3.27,V(out)*12.1/27.1+0))
+Bi_o io_raw 0 V=max(.001,min(3.26,I(Vload)*(1+0)))
+* Input is cycle-averaged by the input telemetry filter. No housekeeping current.
+Bi_i ii_raw 0 V=I(Vsense)
+Rvi vi_raw vi 1k
+Cvi vi 0 10u
+Rvo vo_raw vo 1k
+Cvo vo 0 10u
+Rio io_raw io 1k
+Cio io 0 10u
+Rii ii_raw ii_pre 1k
+Cii ii_pre 0 10u
+Bii ii 0 V=max(.001,min(3.26,V(ii_pre)))
+.options method=gear reltol=0.001
+.tran 20n 12m 0 20n uic
+.control
+set wr_singlescale
+set wr_vecnames
+run
+wrdata wave.dat v(vin) v(out) i(Vload) i(Vsense) i(L1) v(vi) v(vo) v(io) v(ii)
+quit
+.endc
+.end

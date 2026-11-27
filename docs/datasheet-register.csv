@@ -1,0 +1,12 @@
+device,document,locations,official_url,design_use
+LMR33630,SNVSAN3F Rev F,Table 5-1 and Table 6-1 and §7.5 and §8.3 and Table 9-2 and §11,https://www.ti.com/lit/ds/symlink/lmr33630.pdf,400 kHz DDA pinout 5 V network and thermal layout
+TPS54331,SLVS839H Rev H,§6–8 and §10,https://www.ti.com/lit/ds/symlink/tps54331.pdf,Asynchronous alternative and compensation
+TPS54202,SLVSD26C Rev C,§6–8 and §10,https://www.ti.com/lit/ds/symlink/tps54202.pdf,Synchronous alternative
+INA190,SBOS863D Rev D,Table §6.5 and §7.3 and §8.1,https://www.ti.com/lit/ds/symlink/ina190.pdf,A2 gain offset and swing limits
+INA240,SBOS662C Rev C,§6 and §7 and §8,https://www.ti.com/lit/ds/symlink/ina240.pdf,PWM-rejection alternative
+TLV9062,SBOS839N Rev N,§5–6 and §8 and §9,https://www.ti.com/lit/ds/symlink/tlv9062.pdf,SOIC pinout and DC and dynamic behaviour
+ADS1115,SBAS444E Rev E,§4–6 and Tables 7-1 7-3 7-4,https://www.ti.com/lit/ds/symlink/ads1115.pdf,DGS pinout and ranges and conversion mode
+TMP117,SNOSD82D Rev D,Table 5-1 and Tables 7-6 7-7 and §8.2.2 and §10,https://www.ti.com/lit/ds/symlink/tmp117.pdf,DRV pinout and thermal placement and timing
+TPS7A1601,SBVS171F Rev F,§5–6 and §7.3 and §8,https://www.ti.com/lit/ds/symlink/tps7a16.pdf,Independent 3.3 V regulator
+MSPM0G3507,SLASEX6C Rev C,Features and §7,https://www.ti.com/lit/ds/symlink/mspm0g3507.pdf,Proposed MCU platform
+RP2350,Raspberry Pi RP2350 datasheet,Overview and I2C and UART chapters,https://pip.raspberrypi.com/categories/1214-rp2350,MCU alternative

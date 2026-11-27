@@ -1,0 +1,27 @@
+PowerSense vendor-model nominal evaluation
+.include LMR33630A_TRANS.lib
+Vin vin 0 PWL(0 0 .1m 0 .5m 12)
+Ven enable 0 PWL(0 0 .65m 0 .7m 12)
+X1 0 boot enable fb pg 0 sw vcc vin LMR33630A_TRANS
+Cinput vin 0 10u
+Cboot boot sw 100n
+Cvcc vcc 0 1u
+Rpg vcc pg 100k
+L1 sw copper 8.2u
+Rl copper rail .035
+Rco rail cap .006
+Co cap 0 66u
+Rft rail fb 100k
+Rfb fb 0 24.9k
+Rshunt rail out .02
+Rload out 0 2.49
+.save V(vin) V(out)
+.tran 50n 9m 0 50n
+.control
+set wr_singlescale
+set wr_vecnames
+run
+wrdata vendor.dat v(vin) v(out)
+quit
+.endc
+.end

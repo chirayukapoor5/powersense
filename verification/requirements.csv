@@ -1,0 +1,12 @@
+id,target,conditions,rationale,method,acceptance,test
+PWR-01,9–16 V operating range,9/12/16 V at 23 C,Accommodate source variation,Compare late-window load terminal voltage,4.90–5.10 V at all corners,SP-01
+PWR-02,0–2 A with 5 V ±2%,9/12/16 V and 0/0.25/1/2 A,Protect sensor rails,Time-weighted mean at load terminal,4.90–5.10 V at all corners,SP-01
+PWR-03,<50 mVpp switching ripple,12 V and ~2 A at steady state,Control noise,Max minus min with <=20 ns simulation step or 20 MHz scope limit,<50 mVpp,SP-02
+PWR-04,>85% efficiency,12 V and 2 A at 23 C,Reduce heat,Simultaneous input and output power at protected plane,>85% with stated loss coverage,AN-01
+SNS-01,±1% voltage error,9–16 V in and 4.9–5.1 V out at 0–50 C,Bound telemetry error,Worst-case budget then bench sweep,<1% of reading,AN-02
+SNS-02,±2% current error,0.1–2 A at 0–50 C,Distinguish load faults,Worst-case budget then reference sweep,<2% of reading,AN-04
+SNS-03,100 samples/s per electrical channel,4 ADS1115 slots and 400 kHz I2C,Observe persistent disturbances,Conversion-time budget and target timestamps,No missed 10 ms frame,AN-03
+DIA-01,<100 ms detection,Persistent electrical faults specified in test,Flag conditions requiring intervention,Timestamp deterministic injections,<100 ms from first observable fault frame,FW-01
+DIA-02,Configurable temperature thresholds,TMP117 local board temperature,Observe heating,Inject readings across warning/fault thresholds,Warning and latched fault observed,FW-01
+DIA-03,Observe stale and invalid telemetry,Timeout/status injected in host replay,Prevent stale data appearing valid,Inject missing data bus failures and clipping,Diagnostic bits and latched state observed,FW-01
+DIA-04,Monitoring independent of buck enable,Protected input remains present,Keep supervision alive on main rail dropout,Check topology then test supply and bus,Meter 3.3 V and valid communication with buck disabled,LAB-01

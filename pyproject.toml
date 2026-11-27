@@ -1,0 +1,7 @@
+[tool.ruff]
+line-length = 110
+[tool.mypy]
+ignore_missing_imports = true
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

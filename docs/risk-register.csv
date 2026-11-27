@@ -1,0 +1,13 @@
+mode,cause,local_effect,system_effect,detection,prevention,corrective_action,S,O,D,RPN,evidence,residual_risk
+Inductor saturation,Peak or hot current too high,Differential inductance falls,Excess switch current,Scope current probe,Specify 4 A minimum hot rating,Qualify exact inductor,8,3,6,144,AN-01 analytical peak,Proposed only
+Capacitor degradation,DC bias or age,Ceff falls,Droop or ripple,Measure capacitor and TP3,Derate and use four parts,Requalify bank,7,5,5,175,SP-02 and cap-low,No loop proof
+Feedback fault,Open resistor or solder,Wrong FB voltage,Load overvoltage,TP2 and firmware,Place and inspect,Remove power and inspect,9,3,6,162,FW-01 overvoltage,Protection unverified
+Excess current,Customer overload,Temperature rises,Output droop,Shunt and DMM,U1 native limit and bench supply limit,Reduce load,8,4,5,160,FW-01 overload,Device protection unverified
+Source disturbance,Inrush or cable drop,Input sags,Resets,TP1 and timestamp,Short leads and bulk energy,Review source and cable,7,5,4,140,SP line-step and FW brownout,Housekeeping headroom unverified
+Sensor disconnection,Connector or solder fault,Floating signal,Invalid reports,Timeout/plausibility,Strain relief and bus status,Confirm with independent instrument,6,4,6,144,FW-01 flags,In-range opens may evade detection
+ADC saturation,Excess signal,Clipped code,Wrong voltage or current,Range guard,Size dividers and shunts,Verify rails and gain,7,4,4,112,FW-01 plus clip proxy,Pin protection unverified
+Communication fault,Pull-up or bus fault,Missing data,Loss of diagnosis,I2C status/timeout,Bound retries and bus timing,Check rails and addresses,6,4,3,72,FW-01 bus and link,Target driver unverified
+Firmware stall,Unbounded driver path,Missed frames,Stale state,Age and watchdog,Bound HAL and schedule watchdog,Log reset reason,7,3,7,147,Host tick only,Target watchdog open
+Thermal stress,Loss or airflow,High junction temp,Derating or shutdown,Local temperature and probe,Exposed-pad ground and copper,Improve dissipation,8,5,5,200,AN-01 and FW warming,Junction estimate uncorrelated
+Incorrect assembly,Wrong orientation or value,Invalid rails,Loss of function,Current-limited bring-up,Assembly inspection and BOM,Rework under supervision,8,3,5,120,LAB-01,Proposed only
+Poor grounding,Shared hot return,Noise in FB or sensing,Instability or erroneous telemetry,Waveform and ground droop,Ground plane and Kelvin routing,Revise loop and returns,7,4,6,168,Layout review,Routing open

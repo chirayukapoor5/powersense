@@ -1,0 +1,59 @@
+reference,value_or_candidate_mpn,footprint,section,procurement_notes
+J1,Input terminal,term,Power stage,
+F1,2.5 A fuse,2410,Power stage,Select interrupt rating and fuse curve for source
+D1,SS54 Schottky,smb,Power stage,Cathode pin 1; 40 V 5 A candidate
+R2,20 mΩ shunt,2512,Power stage,0.1% 50 ppm/C procurement target
+U1,LMR33630ADDA,dda,Power stage,
+L1,8.2 µH,ind8,Power stage,Isat >= 4 A and nominal DCR <= 35 mΩ
+R1,20 mΩ shunt,2512,Power stage,0.1% 50 ppm/C procurement target
+J2,Load terminal,term,Power stage,
+C1,10 µF 50 V X7R,1206,Switching support,
+C2,220 nF 50 V,0603,Switching support,
+C3,100 nF bootstrap,0603,Switching support,
+C4,1 µF VCC,0603,Switching support,
+C5,22 µF 16 V X7R,1210,Switching support,Verify effective 66 µF bank and TI stability guidance
+C6,22 µF 16 V X7R,1210,Switching support,Verify effective 66 µF bank and TI stability guidance
+C7,22 µF 16 V X7R,1210,Switching support,Verify effective 66 µF bank and TI stability guidance
+C8,22 µF 16 V X7R,1210,Switching support,Verify effective 66 µF bank and TI stability guidance
+R3,100 kΩ 0.1%,0603,Switching support,
+R4,24.9 kΩ 0.1%,0603,Switching support,
+R5,100 kΩ EN pull-down,0603,Switching support,
+JP1,Manual enable jumper,header2,Switching support,
+U2,TPS7A1601DGNR,dgn,Housekeeping,
+R6,178 kΩ,0603,Housekeeping,
+R7,100 kΩ,0603,Housekeeping,
+C9,10 µF 50 V X7R,1206,Housekeeping,
+C10,10 µF 10 V X7R,1206,Housekeeping,
+U3,INA190A2DCKR,sc70,Sensing,
+U8,INA190A2DCKR,sc70,Sensing,
+R8,53.6 kΩ 0.1%,0603,Sensing,
+R9,10 kΩ 0.1%,0603,Sensing,
+R10,15 kΩ 0.1%,0603,Sensing,
+R11,12.1 kΩ 0.1%,0603,Sensing,
+C11,10 nF,0603,Sensing,
+C12,10 nF,0603,Sensing,
+U4,TLV9062IDR,soic,Sensing,
+U5,ADS1115IDGSR,dgs,Acquisition,
+R12,1 kΩ isolator,0603,Acquisition,
+C13,10 µF X7R,0805,Acquisition,Select effective C near 10 µF at operating bias
+R13,1 kΩ isolator,0603,Acquisition,
+C14,10 µF X7R,0805,Acquisition,Select effective C near 10 µF at operating bias
+R14,1 kΩ isolator,0603,Acquisition,
+C15,10 µF X7R,0805,Acquisition,Select effective C near 10 µF at operating bias
+R15,1 kΩ isolator,0603,Acquisition,
+C16,10 µF X7R,0805,Acquisition,Select effective C near 10 µF at operating bias
+U6,TMP117AIDRVR,drv,Acquisition,
+C17,100 nF bypass,0603,Acquisition,
+C18,100 nF bypass,0603,Acquisition,
+C19,100 nF bypass,0603,Acquisition,
+C20,100 nF bypass,0603,Acquisition,
+C21,100 nF bypass,0603,Acquisition,
+R16,2.2 kΩ pull-up,0603,Acquisition,
+R17,2.2 kΩ pull-up,0603,Acquisition,
+J3,MSPM0G3507 MCU harness,header6,Acquisition,Provide exactly one power source and verify LaunchPad jumper configuration
+TP1,VIN_PROTECTED,tp,Test points,
+TP2,REG_5V,tp,Test points,
+TP3,OUT_5V,tp,Test points,
+TP4,V3V3,tp,Test points,
+TP5,SW,tp,Test points,
+TP6,GND,tp,Test points,

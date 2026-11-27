@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "PowerSense") (type "KiCad") (uri "${KIPRJMOD}/PowerSense.pretty") (options "") (descr "Prototype land patterns")))

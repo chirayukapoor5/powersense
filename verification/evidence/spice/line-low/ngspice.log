@@ -1,0 +1,91 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: powersense synchronous buck, transparent behavioural pwm
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+ Reference value :  1.60000e-04
+ Reference value :  3.45346e-04
+ Reference value :  4.72346e-04
+ Reference value :  5.90259e-04
+ Reference value :  7.28025e-04
+ Reference value :  8.68431e-04
+ Reference value :  1.04089e-03
+ Reference value :  1.21359e-03
+ Reference value :  1.37482e-03
+ Reference value :  1.56250e-03
+ Reference value :  1.68938e-03
+ Reference value :  1.82594e-03
+ Reference value :  1.97528e-03
+ Reference value :  2.11560e-03
+ Reference value :  2.31250e-03
+ Reference value :  2.44366e-03
+ Reference value :  2.60194e-03
+ Reference value :  2.79395e-03
+ Reference value :  2.97643e-03
+ Reference value :  3.14618e-03
+ Reference value :  3.27896e-03
+ Reference value :  3.43000e-03
+ Reference value :  3.60394e-03
+ Reference value :  3.76022e-03
+ Reference value :  3.92356e-03
+ Reference value :  4.07002e-03
+ Reference value :  4.26694e-03
+ Reference value :  4.40982e-03
+ Reference value :  4.57726e-03
+ Reference value :  4.73895e-03
+ Reference value :  4.86464e-03
+ Reference value :  4.98100e-03
+ Reference value :  5.15146e-03
+ Reference value :  5.26250e-03
+ Reference value :  5.39491e-03
+ Reference value :  5.54395e-03
+ Reference value :  5.71896e-03
+ Reference value :  5.86010e-03
+ Reference value :  6.00645e-03
+ Reference value :  6.17911e-03
+ Reference value :  6.34786e-03
+ Reference value :  6.48999e-03
+ Reference value :  6.66044e-03
+ Reference value :  6.79044e-03
+ Reference value :  6.95394e-03
+ Reference value :  7.09147e-03
+ Reference value :  7.20501e-03
+ Reference value :  7.32917e-03
+ Reference value :  7.50945e-03
+ Reference value :  7.66750e-03
+ Reference value :  7.81395e-03
+ Reference value :  7.94380e-03
+ Reference value :  8.10207e-03
+ Reference value :  8.27177e-03
+ Reference value :  8.43540e-03
+ Reference value :  8.61664e-03
+ Reference value :  8.81024e-03
+ Reference value :  8.97782e-03
+ Reference value :  9.17395e-03
+ Reference value :  9.28217e-03
+ Reference value :  9.43416e-03
+ Reference value :  9.56798e-03
+ Reference value :  9.68250e-03
+ Reference value :  9.87397e-03
+ Reference value :  1.00358e-02
+ Reference value :  1.02093e-02
+ Reference value :  1.03690e-02
+ Reference value :  1.05143e-02
+ Reference value :  1.06636e-02
+ Reference value :  1.08075e-02
+ Reference value :  1.09980e-02
+ Reference value :  1.11815e-02
+ Reference value :  1.13358e-02
+ Reference value :  1.14655e-02
+ Reference value :  1.16090e-02
+ Reference value :  1.17177e-02
+ Reference value :  1.18790e-02
+
+No. of Data Rows : 775151
+ngspice-47 done

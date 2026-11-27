@@ -1,0 +1,91 @@
+[
+  {
+    "title": "PowerSense",
+    "subtitle": "Intelligent Power Management and Mixed-Signal Diagnostic Platform",
+    "body": [
+      "Nominal 12 V to 5 V reference design for an industrial sensor node",
+      "Independent engineering portfolio project • Revision 0.1"
+    ],
+    "notes": "Introduce the reset complaint and specify protected input, load-plane voltage and observation window."
+  },
+  {
+    "title": "A reset has several plausible causes",
+    "subtitle": "The same visible symptom can originate in the source, converter, load or telemetry chain.",
+    "body": [
+      "Record TP1, TP3, load current and reset on one timebase.",
+      "Establish the customer's reset threshold and allowable dip duration.",
+      "Separate steady-state regulation from transient ride-through."
+    ],
+    "notes": "Ask the customer which rail dropped, how far, for how long and under which load change."
+  },
+  {
+    "title": "Monitoring has independent power",
+    "subtitle": "The protected input feeds both the 5 V conversion stage and the 3.3 V telemetry rail.",
+    "body": [
+      "LMR33630 buck → filter → output shunt → load terminal",
+      "TPS7A1601 → TLV9062, two INA190A2, ADS1115, TMP117 and MCU harness",
+      "JP1 owns buck enable. C++ host firmware logs supervisory states."
+    ],
+    "notes": "Name the measurement planes, feedback sensing before the output shunt and single-ground implementation."
+  },
+  {
+    "title": "Use a 3 A synchronous buck at 2 A",
+    "subtitle": "TI's LMR33630 400 kHz reference closely matches the operating point.",
+    "body": [
+      "LMR33630: integrated high- and low-side MOSFETs and a documented 5 V example.",
+      "TPS54331: flexible compensation, with external diode and higher design effort.",
+      "TPS54202: compact synchronous option with a 2 A continuous rating."
+    ],
+    "notes": "Compare BOM, dissipation, design risk, current headroom and availability of component models."
+  },
+  {
+    "title": "Size the stage from volt-seconds",
+    "subtitle": "An 8.2 µH inductor and 66 µF effective output bank anchor the first design pass.",
+    "body": [
+      "D ≈ (5.016 + 2 × 0.085) / (12 − 2 × 0.025) ≈ 43.4%",
+      "ΔIL ≈ 0.896 App and Ipeak ≈ 2.45 A at 12 V and 2 A",
+      "20 mΩ × 2 A = 40 mV shunt drop • 90.74% analytical efficiency"
+    ],
+    "notes": "Explain why ESR adds a ripple term. Call out the board, switch edge and housekeeping assumptions."
+  },
+  {
+    "title": "Load-step droop can cross a reset threshold",
+    "subtitle": "The generic model met steady-state tests. Its fast load step reached about 4.57 V.",
+    "body": [
+      "Behavioural simulation • 12 DC corners • 10.83 mVpp nominal"
+    ],
+    "image": "verification/evidence/switching.png",
+    "notes": "Point out the different time scales. The generic controller omits the vendor internal loop and PFM."
+  },
+  {
+    "title": "100 mA accuracy remains open",
+    "subtitle": "The conservative worst-case measurement budget totals 2.087% at the lower bound.",
+    "body": [
+      "20 mΩ × 50 V/V = 1 V/A",
+      "125 µV/code at ±4.096 V PGA. Respect 3.3 V input pin limits.",
+      "Four conversions fit an analytical 7.97 ms frame budget.",
+      "Two-point calibration needs independently measured residuals and drift."
+    ],
+    "notes": "A fixed offset matters more at 100 mA. Keep the requirement and prototype status visible."
+  },
+  {
+    "title": "The host replay confirms fault timing",
+    "subtitle": "Persistent overload latched 20 ms after the first affected frame.",
+    "body": [
+      "Three consecutive readings confirm a persistent fault.",
+      "FAULT → SAFE. Five healthy readings plus acknowledgement permit recovery.",
+      "18 deterministic replays include missing data, saturation and simultaneous symptoms."
+    ],
+    "notes": "The latency is a host observation. Physical latency includes analog settling, channel skew and acquisition."
+  },
+  {
+    "title": "The next proof is on the bench",
+    "subtitle": "The CAD prototype passes ERC and DRC, with physical validation still open.",
+    "body": [
+      "Correlate actual power, transient and ripple at the defined measurement planes.",
+      "Verify hardware protection, thermal behaviour and time-stamped MCU acquisition.",
+      "Use the support cases to request specific traces instead of assuming a root cause."
+    ],
+    "notes": "Close by showing the evidence manifest and customer response. The project is independent and unaffiliated with TI."
+  }
+]
