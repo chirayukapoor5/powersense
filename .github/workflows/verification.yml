@@ -46,6 +46,26 @@ jobs:
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         with:
           path: web/dist
+  cad:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install KiCad 10
+        run: |
+          sudo add-apt-repository --yes ppa:kicad/kicad-10.0-releases
+          sudo apt-get install -y --no-install-recommends kicad
+          kicad-cli version
+      - name: Check circuit and board
+        run: |
+          mkdir -p build/cad
+          kicad-cli sch erc --exit-code-violations --format json -o build/cad/erc.json hardware/kicad/powersense.kicad_sch
+          kicad-cli pcb drc --schematic-parity --exit-code-violations --format json -o build/cad/drc.json hardware/kicad/powersense.kicad_pcb
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kicad-reports
+          path: build/cad
   deploy:
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     needs: verify

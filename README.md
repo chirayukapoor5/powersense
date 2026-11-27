@@ -4,7 +4,7 @@
 
 PowerSense is a simulation-first engineering demonstrator for a 12 V nominal to 5 V, 2 A industrial sensor node. It lets reviewers inspect why a rail can reset, whether voltage and current measurements are credible, and what to check at the bench. This independent portfolio project evaluates commercial Texas Instruments components and is unaffiliated with Texas Instruments.
 
-[Engineering dashboard](https://chirayukapoor5.github.io/powersense/) · [Requirements and results](verification/reports/verification.md) · [Technical application note](docs/application-note/powersense-application-note.pdf) · [Source datasheets](docs/datasheet-register.csv)
+[Engineering dashboard](https://chirayukapoor5.github.io/powersense/) · [Completion report](verification/reports/completion.md) · [Requirements and results](verification/reports/verification.md) · [Technical application note](docs/application-note/powersense-application-note.pdf) · [Source datasheets](docs/datasheet-register.csv)
 
 ![Engineering verification](https://github.com/chirayukapoor5/powersense/actions/workflows/verification.yml/badge.svg)
 
@@ -43,6 +43,10 @@ The reference hardware uses a synchronous LMR33630ADDA, two INA190A2 shunt ampli
 ![Unmanufactured PCB rendered by KiCad](hardware/kicad/pcb-top.png)
 
 The editable board and prototype outputs require engineering review before fabrication. The behavioural controller, temperature fixtures, and synthetic fault inputs carry explicit provenance. The low-speed ADC shows filtered telemetry. The independent SPICE waveform provides the switching-ripple evidence.
+
+![Dashboard overview captured from the production build](docs/screenshots/overview.png)
+
+[Oscilloscope screenshot](docs/screenshots/oscilloscope.png) · [KiCad isometric view](hardware/kicad/pcb-isometric.png)
 
 ## Reproduce
 

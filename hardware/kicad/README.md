@@ -2,7 +2,7 @@
 
 Open `powersense.kicad_pro` in KiCad 10. The project uses its bundled project-local symbol and footprint libraries. `hardware/design.json` records pin connections, value candidates and initial placement. The routed .kicad_pcb is the authoritative geometry.
 
-The two-layer board uses top placement and a bottom ground fill. Primary power traces were defined manually. Freerouting 2.6.0 completed connectivity, then the routing was checked and the VIN elbow, connector ground connection and silk were corrected in KiCad. The routing engine placed some bottom tracks, so inspection of hot-loop and ground-return geometry remains necessary.
+The two-layer board uses top placement and a bottom ground fill. Primary power traces were defined manually. Freerouting 2.6.0 completed connectivity, then the routing was checked and corrected for VIN clearance, connector ground, silk and independent shunt taps. The routing engine placed some bottom tracks, so inspection of hot-loop and ground-return geometry remains necessary.
 
 Reproduce the checks:
 

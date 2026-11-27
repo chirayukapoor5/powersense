@@ -1,0 +1,27 @@
+{
+  "category": "SOFTWARE-IN-THE-LOOP",
+  "scope": "Executed-line coverage from the local verification session",
+  "platform": "Windows x64",
+  "python": {
+    "version": "3.12.10",
+    "runner": "pytest-cov 6.1.1",
+    "module": "analysis/calculations.py",
+    "percent": 100,
+    "lines": 78
+  },
+  "cpp": {
+    "compiler": "MinGW GNU 9.2.0",
+    "runner": "CTest then gcov -n",
+    "cmake_flags": "-DCMAKE_CXX_FLAGS=--coverage -DCMAKE_BUILD_TYPE=Debug",
+    "files": {
+      "firmware/src/diagnostics.cpp": {
+        "percent": 92.98,
+        "lines": 114
+      },
+      "firmware/drivers/acquisition.cpp": {
+        "percent": 90.32,
+        "lines": 31
+      }
+    }
+  }
+}

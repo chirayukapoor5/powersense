@@ -1,0 +1,16 @@
+{
+  "category": "SOFTWARE-IN-THE-LOOP",
+  "tool": "MinGW GCC 9.2.0 Windows x64 host Release",
+  "frames_per_run": 10000,
+  "repeats": 5,
+  "elapsed_s": [
+    2.1023308000003453,
+    1.5499520000012126,
+    2.1464544999998907,
+    2.0341977999996743,
+    2.022431499999584
+  ],
+  "median_frames_per_second": 4915,
+  "command": "python scripts/benchmark_host.py <release-executable> --tool-label <local-toolchain>",
+  "scope": "Host process start, CSV parsing, diagnostic update and serialization. Excludes real I2C transactions and target deadlines."
+}

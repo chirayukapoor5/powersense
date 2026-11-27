@@ -25,10 +25,13 @@ Direct divider-to-ADC reduces current and component cost. Dynamic ADC input impe
 - [x] Read DDA pin functions and identify BOOT, VCC, FB, SW and EP.
 - [x] Define independent housekeeping and jumper-owned enable.
 - [x] Locate each stage, shunt, ADC and local temperature sensor in an editable PCB.
-- [ ] Finish routing and verify each rail, high-current path and Kelvin pair against netlist.
+- [x] Complete routing, check each rail against the schematic and move sense taps directly to the shunt pads.
 - [ ] Reduce the U1 CIN-to-PGND loop and validate gate-loop layout against TI reference. Keep SW copper small and away from sense and feedback.
 - [ ] Confirm BOM part numbers, DC bias capacitance, fuse curve, pad geometry and paste apertures against assembly capability.
-- [ ] Resolve every ERC/DRC finding and compare schematic and board connectivity. Inspect probe access and thermal copper after fill.
+- [x] Resolve the reported ERC/DRC findings and compare schematic and board connectivity.
+- [ ] Confirm probe access, physical shunt pickup and thermal copper on an assembled board.
 - [ ] Complete load, ripple, loop stability, thermal and fault bench checks before release.
+
+The FMEA uses illustrative 1–10 ratings. Severity runs from negligible telemetry disturbance to likely loss of the customer rail or damage. Occurrence runs from rare to frequent in the assumed prototype use. Detection runs from straightforward observation to a latent failure with limited diagnostic coverage. Each RPN is the product of those scores. Prioritize input and feedback faults by severity, then use the RPN to compare risks with similar consequences.
 
 See [verified requirements](../verification/reports/verification.md), [FMEA](risk-register.csv), and [bench plan](laboratory-guide.md).

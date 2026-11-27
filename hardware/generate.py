@@ -79,12 +79,12 @@ def make_schematic():
         "Use short paired Kelvin routes at R1/R2. Check V3V3, bus capacitance and MCU power ownership before bring-up.",
     ]
     for index, note in enumerate(notes):
-        lines.append(f'(text {quoted(note)} (at 11 {8 + 3.8*index:.2f} 0) {text_effect(1.5 if index == 0 else 1.05, "left")} (uuid "{uid("note"+str(index))}"))')
+        lines.append(f'(text {quoted(note)} (at 11 {15 + 3.8*index:.2f} 0) {text_effect(1.5 if index == 0 else 1.05, "left")} (uuid "{uid("note"+str(index))}"))')
     for index, part in enumerate(parts):
         ref = part["ref"]
         flag = ref.startswith("FLG")
         ref_visible = "#" + ref if flag else ref
-        x, y = 27.94 + (index % 8) * 48.26, 34.29 + (index // 8) * 31.75
+        x, y = 27.94 + (index % 8) * 48.26, 40.64 + (index // 8) * 31.75
         fields = property_field("Reference", ref_visible, x, y-10.3)
         fields += property_field("Value", part["val"], x, y-8.7)
         fields += property_field("Footprint", "" if flag else "PowerSense:" + part["foot"], x, y, True)

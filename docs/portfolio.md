@@ -46,4 +46,4 @@ A sensor-node designer needs to distinguish source sag, load disturbance and bad
 | Customer communication | Five case studies, application note, lab guide and engineering dashboard |
 | Technical ownership | Reproducible build, evidence and independently scoped acceptance criteria |
 
-This maps project evidence to applications-engineering responsibilities described in the task brief. A specific vacancy listing was not supplied.
+This mapping uses TI's Applications Engineering Intern posting 25017537 as the reference for the role. Component analysis addresses analog circuitry and product selection. Native KiCad files address schematic and layout literacy. The fictional cases and replay evidence practise design review, debugging and technical support. The interview deck and support notes support technical training. [TI careers posting 25017537](https://careers.ti.com/en/sites/CX/job/25017537/)
